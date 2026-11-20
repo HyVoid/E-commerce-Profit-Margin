@@ -40,6 +40,14 @@ Stop guessing your gross margins from misleading store dashboards. This **automa
 | **Refunds, Returns & Chargeback Attribution** | High return rates in January artificially crash January's profit metrics instead of correcting December's holiday sales data. | Anchors every refund, return fee, and supplier credit strictly back to the original transaction Order ID and sale period. | Adjusted Post-Return Net Margin, Refund Bleed Rate (%) by SKU, True Campaign ROAS. |
 | **Omnichannel & Cross-Border Performance** | Inability to see which country, currency, marketplace, or 3PL warehouse is actually generating cash vs. burning capital. | Consolidates multi-store, multi-country CSV exports into one executive dashboard without adding fragile worksheet tabs. | Net Margin by Sales Channel, Country Tax & Duty Burden, Profitable vs. Losing SKU Ranking. |
 
+## Spreadsheet Preview
+
+Want to take a closer look before downloading? You can preview the spreadsheet in Google Sheets to explore its layout, structure, and calculation logic.
+
+**[View Spreadsheet Preview on Google Sheets](https://docs.google.com/spreadsheets/d/1rBB8gtAJMzeZ8l_iz4YVS-xgfYlPnBy8/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)**
+
+> **Note on Compatibility:** The Google Sheets preview may display occasional `#NAME?` errors or formula warnings due to differences between Google Sheets and Microsoft Excel formula compatibility. These are preview-only compatibility issues and do not affect the functionality of the original Excel workbook. For the intended formula behavior and full functionality, please download and open the `.xlsx` file in Microsoft Excel.
+
 ---
 
 ## Who This Is For: Target Job Roles & Ready-to-Use E-commerce Templates
