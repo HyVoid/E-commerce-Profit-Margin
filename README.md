@@ -18,7 +18,7 @@
 Test the order-level reconciliation engine instantly in your browser using the free interactive web app, or download the permanent, offline Microsoft Excel spreadsheet template (backed by a 30-day, no-questions-asked money-back guarantee) for repeatable weekly profit tracking and month-end financial closing.
 
 > 🌐 **Try the Free Online Profit Calculator (Instant Browser Sandbox)**  
-> [**Launch the Free Interactive Web-Based E-commerce Profit Margin Calculator & Order Reconciliation Demo**](https://hyvoid.github.io/ecommerce-profit-calculator-excel/)
+> [**Launch the Free Interactive Web-Based E-commerce Profit Margin Calculator & Order Reconciliation Demo**](https://hyvoid.github.io/E-commerce-Profit-Margin/)
 >
 > 📥 **Get the Automated Offline Excel System (Repeatable Financial Database)**  
 > [**Download the Plug-and-Play E-commerce Profit & Payout Reconciliation Excel Template (.xlsx) with Auto-Updating Formulas**](https://www.theseusworkshop.com/l/xsbprl?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=ecommerce-profit-intelligence)
@@ -86,7 +86,7 @@ Switch to the **Calculation Engine** or **Executive Profit Dashboard**. Within 1
 * Channel-by-channel profitability rankings so you can cut losing products and scale high-margin winners during busy sales seasons.
 
 ### Step 4: Save Locally & Repeat for Ongoing Month-End Closing
-Test how the order-matching engine works right now using the [Free Browser-Based Profit Margin Calculator Demo](https://hyvoid.github.io/ecommerce-profit-calculator-excel/). Once you verify the workflow with sample orders, switch to the permanent offline Excel workbook for ongoing business use.
+Test how the order-matching engine works right now using the [Free Browser-Based Profit Margin Calculator Demo](https://hyvoid.github.io/E-commerce-Profit-Margin/). Once you verify the workflow with sample orders, switch to the permanent offline Excel workbook for ongoing business use.
 
 > 🚀 **Become a 1-Minute E-commerce Financial Analyst Today:**  
 > Stop flying blind on gross revenue or wasting weekends wrestling with broken spreadsheets. [**Download the Automated E-commerce Profit & Reconciliation Excel Toolkit (.xlsx)**](https://www.theseusworkshop.com/l/xsbprl?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=ecommerce-profit-intelligence), paste your store CSV data locally, and pinpoint your highest-profit decisions in under 60 seconds.
@@ -145,7 +145,7 @@ Rather than replacing your existing store or accounting systems, our templates i
 
 * 🛒 **Explore All Business & Financial Templates:** [**Visit the Official Theseus Workshop Store for Plug-and-Play Excel Dashboards & Decision Support Tools**](https://www.theseusworkshop.com?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=about-section-main-store)
 * 📥 **Get This E-commerce Profit System:** [**Download the E-commerce Profit & Reconciliation Excel Toolkit (.xlsx) on Theseus Workshop**](https://www.theseusworkshop.com/l/xsbprl?utm_source=github&utm_medium=GitHub%20README&utm_campaign=readme%20new%20launch&utm_content=ecommerce-profit-intelligence)
-* 🖥️ **Test in Browser First:** [**Open the Free Interactive Web-Based E-commerce Profit Margin Calculator Demo**](https://hyvoid.github.io/ecommerce-profit-calculator-excel/)
+* 🖥️ **Test in Browser First:** [**Open the Free Interactive Web-Based E-commerce Profit Margin Calculator Demo**](https://hyvoid.github.io/E-commerce-Profit-Margin/)
 
 ---
 
