@@ -494,7 +494,7 @@ Explore adjacent Excel decision tools for e-commerce reconciliation, cross-borde
 - **[amazon-wbr-sqp-analytics-template](https://github.com/HyVoid/amazon-wbr-sqp-analytics-template)** — Transform Amazon Seller Central SQP and Sellerboard exports into standardized weekly executive business reviews.
 - **[landed-cost-calculator-retail-deduction-excel](https://github.com/HyVoid/landed-cost-calculator-retail-deduction-excel)** — Reconcile PO-estimated landed costs against actual freight, duty, FX, and retailer remittance deductions to expose true SKU-level net margin.
 - **[Multi-Currency-Trade-Financial-Analyzer](https://github.com/HyVoid/Multi-Currency-Trade-Financial-Analyzer)** — Measure cross-border trade profitability across multi-currency revenues, procurement costs, and FX conversion effects.
-- **[b2b-pricing-landed-cost-excel-model](https://github.com/HyVoid/b2b-pricing-landed-cost-excel-model)** — Calculate SKU-level landed costs, cost-to-serve, and pocket-margin waterfalls for cross-border wholesale pricing decisions.
+- **[B2B-Distribution-Pricing](https://github.com/HyVoid/B2B-Distribution-Pricing)** — Calculate SKU-level landed costs, cost-to-serve, and pocket-margin waterfalls for cross-border wholesale pricing decisions.
 - **[rolling-cashflow-forecast](https://github.com/HyVoid/rolling-cashflow-forecast)** — Forecast rolling liquidity under changing sales, supplier payment, and operating expense assumptions.
 
 ---
