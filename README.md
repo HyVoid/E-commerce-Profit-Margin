@@ -465,7 +465,7 @@ This product is maintained and improved through practical use and user feedback.
 
 - **Questions & workflow fit:** [Ask a question in the Theseus Workshop community Q&A](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)
 - **Ideas & improvements:** [Share an idea or use case](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas)
-- **Report a bug or technical issue:** [Open a bug report for E-commerce Profit & Reconciliation Toolkit](https://github.com/HyVoid/ecommerce-profit-calculator-excel/issues/new?template=bug-report.yml) *(please include the affected workflow, Excel version/environment, and reproduction steps)*
+- **Report a bug or technical issue:** [Open a bug report for E-commerce Profit & Reconciliation Toolkit](https://github.com/HyVoid/E-commerce-Profit-Margin/issues/new?template=bug-report.yml) *(please include the affected workflow, Excel version/environment, and reproduction steps)*
 - **Product updates & changelog:** [Follow Product Updates](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates)
 
 ### Privacy & Safe Examples
@@ -491,7 +491,7 @@ Explore adjacent Excel decision tools for e-commerce reconciliation, cross-borde
 
 - **[shopify-pnl-reconciliation-excel](https://github.com/HyVoid/shopify-pnl-reconciliation-excel)** — Reconcile multi-store Shopify sales exports against SKU-level COGS, allocated multi-currency OPEX, and bank statements to produce a reliable monthly P&L.
 - **[shopify-cash-flow-forecast-excel-toolkit](https://github.com/HyVoid/shopify-cash-flow-forecast-excel-toolkit)** — Connect Shopify sales, bank transactions, advertising spend, and inventory purchasing into a unified 12-week cash flow forecast.
-- **[amazon-wbr-sqp-analytics-template](https://github.com/HyVoid/amazon-wbr-sqp-analytics-template)** — Transform Amazon Seller Central SQP and Sellerboard exports into standardized weekly executive business reviews.
+- **[Amazon-Business-Review](https://github.com/HyVoid/Amazon-Business-Review)** — Transform Amazon Seller Central SQP and Sellerboard exports into standardized weekly executive business reviews.
 - **[landed-cost-calculator-retail-deduction-excel](https://github.com/HyVoid/landed-cost-calculator-retail-deduction-excel)** — Reconcile PO-estimated landed costs against actual freight, duty, FX, and retailer remittance deductions to expose true SKU-level net margin.
 - **[Multi-Currency-Trade-Financial-Analyzer](https://github.com/HyVoid/Multi-Currency-Trade-Financial-Analyzer)** — Measure cross-border trade profitability across multi-currency revenues, procurement costs, and FX conversion effects.
 - **[B2B-Distribution-Pricing](https://github.com/HyVoid/B2B-Distribution-Pricing)** — Calculate SKU-level landed costs, cost-to-serve, and pocket-margin waterfalls for cross-border wholesale pricing decisions.
