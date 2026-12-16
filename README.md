@@ -489,7 +489,7 @@ Theseus Workshop turns established business and operational logic into practical
 
 Explore adjacent Excel decision tools for e-commerce reconciliation, cross-border landed costs, and cash flow planning:
 
-- **[shopify-pnl-reconciliation-excel](https://github.com/HyVoid/shopify-pnl-reconciliation-excel)** — Reconcile multi-store Shopify sales exports against SKU-level COGS, allocated multi-currency OPEX, and bank statements to produce a reliable monthly P&L.
+- **[shopify-Financial-Reconciliation](https://github.com/HyVoid/shopify-Financial-Reconciliation)** — Reconcile multi-store Shopify sales exports against SKU-level COGS, allocated multi-currency OPEX, and bank statements to produce a reliable monthly P&L.
 - **[shopify-cash-flow-forecast-excel-toolkit](https://github.com/HyVoid/shopify-cash-flow-forecast-excel-toolkit)** — Connect Shopify sales, bank transactions, advertising spend, and inventory purchasing into a unified 12-week cash flow forecast.
 - **[Amazon-Business-Review](https://github.com/HyVoid/Amazon-Business-Review)** — Transform Amazon Seller Central SQP and Sellerboard exports into standardized weekly executive business reviews.
 - **[landed-cost-calculator-retail-deduction-excel](https://github.com/HyVoid/landed-cost-calculator-retail-deduction-excel)** — Reconcile PO-estimated landed costs against actual freight, duty, FX, and retailer remittance deductions to expose true SKU-level net margin.
